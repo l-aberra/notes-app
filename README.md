@@ -1,6 +1,6 @@
 # Notes App
 
-A full-stack notes application built with:
+A full-stack notes application (with login) built with:
 
 - Angular
 - Python
